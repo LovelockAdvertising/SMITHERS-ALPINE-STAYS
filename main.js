@@ -1,3 +1,9 @@
+// Footer copyright year: updates itself every January 1
+(function () {
+  var year = document.getElementById('year');
+  if (year) year.textContent = new Date().getFullYear();
+})();
+
 (function () {
   const root = document.documentElement;
 
